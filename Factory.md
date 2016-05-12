@@ -1,1 +1,9 @@
-<div class="span9"><div class="page-header"><h1><small>interface</small> Factory</h1><h4><small>package <a href="../../pixi/flump/index.html">pixi.flump</a></small></h4>    </div><div class="body"><div class="doc doc-main"><div class="indent"><p></p></div></div><h3 class="section">Methods</h3><div class="fields"><div class="field "><a name="displayClassExists"></a><h3><p><code><a href="#displayClassExists"><span class="identifier">displayClassExists</span></a> (<span style="white-space:nowrap">id:<span class="type">String</span></span>):<span class="type">Bool</span></code></p></h3><div class="doc"><p></p></div></div><div class="field "><a name="getMovieClass"></a><h3><p><code><a href="#getMovieClass"><span class="identifier">getMovieClass</span></a> (<span style="white-space:nowrap">id:<span class="type">String</span></span>):<span class="type">Class</span>&lt;<a class="type" title="" href="../../pixi/flump/Movie.html">Movie</a>&gt;</code></p></h3><div class="doc"><p></p></div></div><div class="field "><a name="getSpriteClass"></a><h3><p><code><a href="#getSpriteClass"><span class="identifier">getSpriteClass</span></a> (<span style="white-space:nowrap">id:<span class="type">String</span></span>):<span class="type">Class</span>&lt;<a class="type" title="" href="../../pixi/flump/Sprite.html">Sprite</a>&gt;</code></p></h3><div class="doc"><p></p></div></div></div></div></div>
+### package pixi.flump
+
+#### Methods
+
+displayClassExists (id:String):Bool
+
+getMovieClass (id:String):Class<Movie>
+
+getSpriteClass (id:String):Class<Sprite>
