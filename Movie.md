@@ -4,7 +4,9 @@
 
 #### Constructor
 
-~~new (symbolId:String, ?resourceId:String)~~
+~~~
+new (symbolId:String, ?resourceId:String)
+~~~
 
 ####Variables
 
