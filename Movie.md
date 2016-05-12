@@ -1,6 +1,6 @@
 ### package pixi.flump
 
-### extends pixi.core.display.Container
+### extends pixi.Container
 
 #### Constructor
 
